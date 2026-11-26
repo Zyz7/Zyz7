@@ -18,6 +18,7 @@ integrations, and internal modules. I also work on the frontend when projects re
 | **SysPharmacy** | Desktop inventory & sales system for a pharmacy | Java, Swing, SQLite |
 | **Blog Laravel** | Blog platform with auth and post management | PHP, Laravel, PostgreSQL |
 | **Dashboard** | Interactive metrics dashboard | JS, Bootstrap |
+| **Tic Tac Toe** | A classic Tic-Tac-Toe game that runs in the terminal | Python |  
 | **Numerical Conversion** | CLI number base converter | C |
 
 ### ⚙️ Languages & Tools
